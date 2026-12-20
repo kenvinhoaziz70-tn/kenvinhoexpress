@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KenvinhoExpress — articles, culture, actualités et découvertes.">
+  <title>KenvinhoExpress</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">K</span><span>Kenvinho<span class="accent">Express</span></span></a>
+    <nav>
+      <a href="#articles" data-i18n="navArticles">Articles</a>
+      <a href="#images" data-i18n="navImages">Images</a>
+      <a href="#videos" data-i18n="navVideos">Vidéos</a>
+      <a href="#news" data-i18n="navNews">Actualités</a>
+      <a href="#about" data-i18n="navAbout">À propos</a>
+    </nav>
+    <select id="language" aria-label="Language">
+      <option value="fr">FR</option><option value="ar">العربية</option><option value="en">EN</option>
+    </select>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">DÉCOUVRIR • COMPRENDRE • PARTAGER</p>
+        <h1 data-i18n="heroTitle">Le monde en idées, en images et en histoires.</h1>
+        <p class="hero-sub" data-i18n="heroText">Un espace pour explorer la culture, les découvertes et les sujets qui font parler.</p>
+        <a class="primary-btn" href="#articles" data-i18n="explore">Explorer les articles</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="globe">KX</div><span class="spark s1">✦</span><span class="spark s2">✧</span></div>
+    </section>
+
+    <section class="search-wrap">
+      <label for="search" data-i18n="searchLabel">Rechercher sur KenvinhoExpress</label>
+      <input id="search" type="search" placeholder="Rechercher un article, un sujet..." data-i18n-placeholder="searchPlaceholder">
+      <p id="searchStatus" class="muted" aria-live="polite"></p>
+    </section>
+
+    <section id="articles" class="section">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="featured">À LA UNE</p><h2 data-i18n="articlesTitle">Articles à découvrir</h2></div></div>
+      <div class="cards" id="articleCards">
+        <article class="article-card" data-search="tunisie histoire civilisation carthage patrimoine">
+          <div class="card-art art-tunisia"><span>تونس</span></div><div class="card-body"><span class="tag">Culture</span><h3 data-i18n="article1Title">Tunisie : une histoire qui traverse les siècles</h3><p data-i18n="article1Text">Un aperçu du patrimoine, des civilisations et des traces qui façonnent la Tunisie.</p><a href="#about" data-i18n="readMore">Lire la suite →</a></div>
+        </article>
+        <article class="article-card" data-search="technologie intelligence artificielle futur innovation">
+          <div class="card-art art-tech"><span>AI / 未来</span></div><div class="card-body"><span class="tag">Technologie</span><h3 data-i18n="article2Title">L'intelligence artificielle change-t-elle notre quotidien ?</h3><p data-i18n="article2Text">Comprendre simplement les usages, les opportunités et les questions de demain.</p><a href="#about" data-i18n="readMore">Lire la suite →</a></div>
+        </article>
+        <article class="article-card" data-search="science espace univers planètes exploration">
+          <div class="card-art art-space"><span>✦ SPACE</span></div><div class="card-body"><span class="tag">Science</span><h3 data-i18n="article3Title">L'espace : les grandes questions encore ouvertes</h3><p data-i18n="article3Text">Des planètes lointaines à l'origine de l'univers, un voyage au cœur des découvertes.</p><a href="#about" data-i18n="readMore">Lire la suite →</a></div>
+        </article>
+      </div>
+      <p class="notice" data-i18n="demoNotice">Contenu de démonstration : remplace ces exemples par tes propres articles avant le lancement officiel.</p>
+    </section>
+
+    <section id="images" class="section alt-section"><p class="eyebrow" data-i18n="visual">EN IMAGES</p><h2 data-i18n="imagesTitle">Galerie visuelle</h2><div class="gallery"><div class="gallery-tile g1">CULTURE</div><div class="gallery-tile g2">DISCOVERY</div><div class="gallery-tile g3">IDEAS</div></div></section>
+
+    <section id="videos" class="section"><p class="eyebrow" data-i18n="watch">À REGARDER</p><h2 data-i18n="videosTitle">Vidéos</h2><div class="video-placeholder"><div class="play">▶</div><div><h3 data-i18n="videoComing">Tes vidéos seront bientôt ici</h3><p data-i18n="videoText">Ajoute des liens YouTube ou tes propres vidéos dans cette section.</p></div></div></section>
+
+    <section id="news" class="section alt-section"><p class="eyebrow" data-i18n="stayInformed">RESTER INFORMÉ</p><h2 data-i18n="newsTitle">Actualités</h2><p data-i18n="newsText">Cette rubrique est prête à accueillir tes nouvelles publications. Ajoute des informations vérifiées et indique toujours leurs sources.</p></section>
+
+    <section id="about" class="section about"><p class="eyebrow" data-i18n="who">QUI SOMMES-NOUS ?</p><h2 data-i18n="aboutTitle">À propos de KenvinhoExpress</h2><p data-i18n="aboutText">KenvinhoExpress est un espace indépendant de découverte et de partage autour de la culture, de la technologie, de la science et de l'actualité. Notre objectif : rendre les sujets intéressants accessibles à tous.</p></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">K</span><span>Kenvinho<span class="accent">Express</span></span></a><p>© <span id="year"></span> KenvinhoExpress. <span data-i18n="rights">Tous droits réservés.</span></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
